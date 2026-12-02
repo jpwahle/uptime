@@ -246,11 +246,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/supplementprice.app.ico",
     "slug": "supplement-price",
     "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.57%",
-    "uptimeYear": "99.56%",
+    "uptime": "99.52%",
+    "uptimeDay": "95.79%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "98.43%",
+    "uptimeYear": "99.52%",
     "time": 2081,
     "timeDay": 326,
     "timeWeek": 1345,
@@ -258,7 +258,8 @@
     "timeYear": 2081,
     "dailyMinutesDown": {
       "2026-11-03": 186,
-      "2026-11-12": 441
+      "2026-11-12": 441,
+      "2026-12-02": 61
     }
   },
   {
@@ -267,17 +268,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/printercartridgeprices.com.ico",
     "slug": "printer-cartridge-prices",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.91%",
+    "uptimeDay": "95.81%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.91%",
     "time": 1396,
     "timeDay": 789,
     "timeWeek": 1185,
     "timeMonth": 1322,
     "timeYear": 1396,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-02": 60
+    }
   },
   {
     "name": "Power Bank Price",
@@ -285,18 +288,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/powerbankprice.com.ico",
     "slug": "power-bank-price",
     "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.60%",
-    "uptimeYear": "99.73%",
+    "uptime": "99.64%",
+    "uptimeDay": "95.83%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "99.47%",
+    "uptimeYear": "99.64%",
     "time": 1482,
     "timeDay": 682,
     "timeWeek": 1210,
     "timeMonth": 1378,
     "timeYear": 1482,
     "dailyMinutesDown": {
-      "2026-11-03": 174
+      "2026-11-03": 174,
+      "2026-12-02": 60
     }
   },
   {
