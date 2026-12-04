@@ -292,21 +292,22 @@
     "url": "https://powerbankprice.com/",
     "icon": "https://icons.duckduckgo.com/ip3/powerbankprice.com.ico",
     "slug": "power-bank-price",
-    "status": "up",
+    "status": "down",
     "uptime": "98.28%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.20%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "90.16%",
     "uptimeMonth": "97.74%",
     "uptimeYear": "98.28%",
-    "time": 1507,
-    "timeDay": 2047,
-    "timeWeek": 1448,
-    "timeMonth": 1429,
-    "timeYear": 1507,
+    "time": 1490,
+    "timeDay": 1585,
+    "timeWeek": 1361,
+    "timeMonth": 1406,
+    "timeYear": 1490,
     "dailyMinutesDown": {
       "2026-11-03": 174,
       "2026-12-03": 630,
-      "2026-12-02": 358
+      "2026-12-02": 358,
+      "2026-12-04": 4
     }
   },
   {
@@ -374,18 +375,20 @@
     "url": "https://petfoodprices.app/",
     "icon": "https://icons.duckduckgo.com/ip3/petfoodprices.app.ico",
     "slug": "pet-food-prices",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2240,
-    "timeDay": 1547,
-    "timeWeek": 6304,
-    "timeMonth": 2602,
-    "timeYear": 2240,
-    "dailyMinutesDown": {}
+    "time": 2201,
+    "timeDay": 1133,
+    "timeWeek": 5554,
+    "timeMonth": 2528,
+    "timeYear": 2201,
+    "dailyMinutesDown": {
+      "2026-12-04": 2
+    }
   },
   {
     "name": "Razor Blade Prices",
